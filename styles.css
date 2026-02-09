@@ -1,40 +1,100 @@
+/* Reset and Basic Styles */
 * {
-  box-sizing: border-box;
-  font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  padding: 1rem;
-  background: #fff;
-  color: #111;
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
 }
 
+/* Header Styles */
 header {
-  text-align: center;
-  margin-bottom: 2rem;
+    background-color: #e31c1c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 2rem;
 }
 
-h1 {
-  font-size: 2rem;
-  margin-bottom: 0.3rem;
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
 }
 
-h2 {
-  margin-top: 2rem;
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    text-transform: uppercase;
 }
 
-a {
-  display: inline-block;
-  padding: 0.75rem 1rem;
-  border: 1px solid #000;
-  text-decoration: none;
-  color: #000;
-  margin-top: 0.5rem;
+/* Hero Section */
+#hero {
+    position: relative;
+    text-align: center;
 }
 
+#hero img {
+    width: 100%;
+    height: auto;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+}
+
+/* Specials Section */
+#specials {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background-color: #ffcc00;
+}
+
+.special-item {
+    text-align: center;
+}
+
+.special-item img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.special-item p {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Footer */
 footer {
-  text-align: center;
-  margin-top: 3rem;
-  font-size: 0.8rem;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 1rem;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
 }
